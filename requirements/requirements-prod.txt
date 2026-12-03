@@ -1,6 +1,6 @@
 paramiko==5.1.0
-click==8.5.0
-typer==0.27.3
-PyYAML==6.0.3
+click==8.5.1
+typer==0.29.3
+PyYAML==6.0.4
 typing-extensions==4.16.0
 
